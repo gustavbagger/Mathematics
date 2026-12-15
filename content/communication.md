@@ -11,7 +11,7 @@ title: Communication
 
 #### Seminars
 
-- **Norm-Euclidean cyclic fields of prime degree**_,Number Theory seminar, University of Copenhagen_,December 2026
+- **Norm-Euclidean cyclic fields of prime degree**_, Number Theory seminar, University of Copenhagen_, December 2026
 - **Chasing primitive elements**_, Algebra seminar, University of Oslo_, September 2026
 - **Adèles: when one completion simply won’t do!**_, Number Theory seminar, University of New South Wales_, July 2026
 - **Cyclotomic composites**_, Number Theory seminar, University of New South Wales_, March 2026
